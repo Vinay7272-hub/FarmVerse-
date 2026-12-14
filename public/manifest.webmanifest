@@ -1,0 +1,10 @@
+{
+  "name": "FarmVerse AI",
+  "short_name": "FarmVerse",
+  "description": "Smart farming ecosystem",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f5",
+  "theme_color": "#166534",
+  "icons": []
+}
